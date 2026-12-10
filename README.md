@@ -80,3 +80,5 @@ $xx.npy shape: (300,30,4), where "300" is the total number of water molecules in
 2. In the "box" Path, each *$xx*.npy (i.e., 1.npy, 2.npy, ...) file also represents the $xx step (i.e., 1.npy, 2.npy, ...) during the MD simulation. And these files correspond one by one to the files in the coord path.
 
 *$xx*.npy shape: (9,) - (*time, boxx, boxy, boxz, temp, press, rho, pot, ent, pb*) for a configuration from *$xx* step - can read from boxdata.csv. Herein, our model only learn the *rho* and *pot* information for a configuration from *$xx* step.
+
+Data correction: The 1800 bar, 190 K dataset in the Zenodo(https://zenodo.org/records/19327735?preview_file=Fig+Supplementary.zip, Fig Supplementary FigS1-6 1800bar190K) archive was mistakenly uploaded as a duplicate of the 1800 bar, 195 K dataset. The correct 1800 bar, 190 K data are now available in this repository as 1800bar190K.zip. Please use this file for the 1800 bar, 190 K condition.
